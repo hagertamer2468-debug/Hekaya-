@@ -59,7 +59,6 @@ The goal is to help young users understand the key events, values, and lessons f
 The **Hekaya** application includes:
 
 -  **Audio & Text Stories**
--  **Animated Stories**
 -  **Interactive Journey Map**
 -  **Interactive Prophets Tree**
 -  **Key Events Highlighting**
@@ -78,4 +77,4 @@ The **Hekaya** application includes:
 ---
 
 ## 📌 **Project Link**
-https://drive.google.com/drive/folders/1fMc5X60KD9vc5yu85Nu99aCe6gFcf2TU?usp=sharing
+](https://sites.google.com/view/projecthekaya/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9)
